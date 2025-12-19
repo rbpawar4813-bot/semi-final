@@ -1,0 +1,14 @@
+{
+  "name": "axionyx-static",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Static website for Axionyx",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'No build step required for static site'"
+  },
+  "dependencies": {
+    "serve": "^14.2.1"
+  }
+}
