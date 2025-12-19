@@ -7,3 +7,5 @@
     3. Run `npm run dev` to start the development server.
     
     This project was generated through Alpha. For more information, visit [dualite.dev](https://dualite.dev).
+
+    https://delightful-raindrop-49a6d4.netlify.app/about
